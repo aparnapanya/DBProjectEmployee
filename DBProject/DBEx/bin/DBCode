@@ -1,0 +1,9 @@
+create database employee_db;
+show databases;
+use employee_db;
+show tables;
+create table employee(id int  auto_increment primary key,name varchar(20),age int,designation varchar(10),salary double);
+show tables;
+select * from employee;
+
+
